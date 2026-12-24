@@ -36,6 +36,11 @@ without the CLI:
 pnpx giget gh:heximon/starters/minimal my-app
 ```
 
+The `@heximon/*` packages live on GitHub Packages, not on the public npm registry. The `.npmrc` of each
+template names that registry. The install also needs a token: add one with the `read:packages` scope to your
+own `~/.npmrc`, never to the project. See
+[Installation](https://heximon.dev/docs/getting-started/installation#authenticate-to-the-package-registry).
+
 ## Learn more
 
 - [Creating a new app](https://heximon.dev/docs/cli/create) — every flag, and where templates come from.

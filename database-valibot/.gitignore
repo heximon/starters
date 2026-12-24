@@ -4,3 +4,6 @@ dist
 .heximon-*
 .env
 .env.*
+.dev.vars
+.dev.vars.*
+.wrangler
